@@ -1,0 +1,8 @@
+# personal data the skills may read, never publish
+profile.local.md
+**/profile.local.md
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store

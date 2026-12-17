@@ -1,0 +1,17 @@
+{
+  "name": "one-reader",
+  "version": "1.0.0",
+  "description": "Writes and revises outward-facing text (emails, applications, cover letters, web copy, LinkedIn posts, reports) so it reads like a specific person wrote it for one reader. English and Austrian German.",
+  "author": {
+    "name": "Paul Pignitter",
+    "url": "https://github.com/Queezo1"
+  },
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "applications",
+    "cover-letter",
+    "email",
+    "german"
+  ]
+}

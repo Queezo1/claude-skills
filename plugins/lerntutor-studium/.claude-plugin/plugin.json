@@ -1,0 +1,16 @@
+{
+  "name": "lerntutor-studium",
+  "version": "1.0.0",
+  "description": "Tutor-Modus fürs Studium (Software Engineering): Lernchats, Lernpläne, Prüfungsvorbereitung, Programmieren lernen. Erklärt ausführlich in einfacher Sprache und gibt bei Aufgaben nur Hinweise.",
+  "author": {
+    "name": "Paul Pignitter",
+    "url": "https://github.com/Queezo1"
+  },
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "tutor",
+    "study",
+    "german"
+  ]
+}

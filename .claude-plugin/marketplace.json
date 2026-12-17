@@ -1,0 +1,18 @@
+{
+  "name": "queezo1-skills",
+  "owner": {
+    "name": "Paul Pignitter"
+  },
+  "plugins": [
+    {
+      "name": "one-reader",
+      "source": "./plugins/one-reader",
+      "description": "Outward-facing text that reads like one person wrote it for one reader (English, Austrian German)."
+    },
+    {
+      "name": "lerntutor-studium",
+      "source": "./plugins/lerntutor-studium",
+      "description": "Study tutor mode for software engineering students (German)."
+    }
+  ]
+}
