@@ -5,7 +5,7 @@ Two Claude Code plugins I wrote and use myself. Each one is a skill folder with 
 | Plugin | What it does | Language |
 |---|---|---|
 | [**one-reader**](plugins/one-reader/skills/one-reader/SKILL.md) | Writes and revises outward-facing text (emails, applications, cover letters, web copy, LinkedIn posts, reports) so it reads like one person wrote it for one reader. Works in passes: material, shape, draft, structure, surface, voice, then a scan and a cold read. | English, Austrian German |
-| [**lerntutor-studium**](plugins/lerntutor-studium/skills/lerntutor-studium/SKILL.md) | Tutor mode for studying software engineering: every topic starts with the problem it solves, then theory step by step, an example, pitfalls and a short summary. For assignments it plans the approach with you and then gives hints instead of handing out solutions. | German |
+| [**lerntutor-studium**](plugins/lerntutor-studium/skills/lerntutor-studium/SKILL.md) | Tutor mode for studying software engineering: every topic starts with the problem it solves, then theory step by step, an example, pitfalls and a short summary. Anything that runs in steps gets a small click-through example with its own data. For assignments it plans the approach with you and then gives hints instead of handing out solutions. | German |
 
 ## one-reader in more detail
 
